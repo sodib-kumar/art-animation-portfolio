@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Every Door Tells a Story</title>
+<meta name="claude:search" content="Sodib Kumar’s hand-drawn portfolio storybook. Scrolling walks through magical doors into rooms for an introduction, projects, skills, a playground and contact, then loops.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="load" role="status">
+<svg width="140" height="140" viewBox="0 0 100 100" fill="none" stroke="#393832" stroke-width="2" stroke-linecap="round"><path pathLength="1" d="M14 46Q34 30 50 12Q68 30 87 46M22 41L23 88Q50 85 78 89L77 40M40 87V62Q50 48 61 62V87M55 74h1"/></svg>
+<h2>Preparing your little world...</h2><b id="pct">0%</b></div>
+<button id="exit">↩ Exit Journey</button><button id="back">Back to corridor</button>
+<svg id="hall" aria-hidden="true"></svg>
+<div id="title"><h1>Every door tells a story.</h1><p>Scroll to walk straight. Click a door to go inside.</p></div>
+<div id="boy" class="hi" aria-hidden="true"><div id="say">Hi! I’m your guide. Scroll and follow me.</div>
+<svg viewBox="0 0 100 190" stroke="#393832" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="50" cy="183" rx="32" ry="5" fill="#0003" stroke="none"/>
+<g class="leg"><path fill="#566a85" d="M34 112h17l-4 62H36z"/><path fill="#F8F4EA" d="M35 172h13v8q-10 4-18 0q0-6 5-8z"/></g><g class="leg two"><path fill="#4b5e77" d="M49 112h17l-2 62H53z"/><path fill="#F8F4EA" d="M52 172h13q5 2 5 8q-8 4-18 0z"/></g>
+<path fill="#d9826b" d="M36 66Q50 60 64 66Q73 72 70 118Q50 124 30 118Q27 72 36 66z"/><path fill="#e8b48f" d="M44 54h12v12q-6 6-12 0z"/>
+<path fill="#d9826b" d="M34 70Q24 74 20 108l9 3L39 82z"/><circle cx="24" cy="113" r="5" fill="#e8b48f"/>
+<g class="front"><path fill="none" d="M42 65q8 12 16 0M46 72v10M54 72v10M36 98q14 6 28 0l3 14H33z"/>
+<g class="arm"><path fill="#d9826b" d="M64 69Q76 74 90 50l-8-5L63 80z"/><path fill="#e8b48f" d="M83 45q-2-9 2-10l3 6 2-8 4 1-1 8 6-3q0 10-6 12z"/></g>
+<circle cx="29" cy="38" r="5" fill="#e8b48f"/><circle cx="71" cy="38" r="5" fill="#e8b48f"/><path fill="#f0c19c" d="M30 30Q32 12 50 12Q68 12 70 30Q72 58 50 60Q28 58 30 30z"/>
+<path fill="#3d2b22" d="M28 34Q22 6 52 7Q78 8 72 35Q68 20 58 21Q46 32 32 26z"/><ellipse cx="41" cy="37" rx="2.5" ry="3.5" fill="#393832"/><ellipse cx="59" cy="37" rx="2.5" ry="3.5" fill="#393832"/><path fill="none" d="M37 30q4-3 8 0M55 30q4-3 8 0M50 39l-2 7h4M42 50q8 7 16 0"/></g>
+<g class="back"><path fill="#d9826b" d="M66 70q10 4 14 38l-9 3-10-29z"/><circle cx="76" cy="113" r="5" fill="#e8b48f"/><path fill="#7b9a86" d="M36 76q14-8 28 0l2 34q-16 8-32 0z"/><path fill="none" d="M40 94h20M38 68l2 12M62 68l-2 12"/>
+<circle cx="29" cy="38" r="5" fill="#e8b48f"/><circle cx="71" cy="38" r="5" fill="#e8b48f"/><path fill="#3d2b22" d="M29 32Q27 6 52 8Q74 9 71 34Q72 54 58 58L50 54L42 58Q28 54 29 32z"/><path fill="none" stroke="#8B7057" d="M42 16q14-6 22 10M38 26q4 18 10 24"/></g></svg></div>
+<svg width="0" height="0" style="position:absolute" id="lib"><defs>
+<symbol id="pigeon" viewBox="0 0 60 50" overflow="visible"><path fill="#9aa8b5" d="M8 30Q14 14 34 20Q34 4 46 6Q56 10 50 22Q48 42 28 40L2 36z"/><path fill="#6f7f90" d="M14 28q14-6 26 4q-14 8-26-4"/><path fill="#e2a33b" d="M52 12l8 4-8 3z"/><circle cx="46" cy="13" r="2" fill="#393832"/><path fill="none" stroke="#d9826b" d="M26 40v9h5M34 39v10h5"/></symbol>
+<symbol id="plant" viewBox="0 0 60 80"><path fill="#8fae85" d="M30 50Q0 40 6 16Q26 20 30 50Q18 8 34 2Q46 20 30 50Q38 16 58 20Q56 44 30 50"/><path fill="#d9826b" d="M14 48h32l-6 32H20z"/></symbol>
+<symbol id="cat" viewBox="0 0 60 60" overflow="visible"><path class="tail" fill="none" style="stroke:#d9a066;stroke-width:6" d="M44 55q20 2 12-24"/><path class="purr" fill="#d9a066" d="M13 59Q10 34 30 32Q50 34 47 59z"/><g class="head"><path fill="#e3ad72" d="M16 26V4l10 8h8l10-8v22q-2 14-14 14T16 26z"/><g class="blink"><circle cx="24" cy="23" r="2.5" fill="#393832"/><circle cx="36" cy="23" r="2.5" fill="#393832"/></g><path fill="none" d="M27 30q3 3 6 0M8 27l12 2M8 33l12-1M52 27l-12 2M52 33l-12-1"/></g></symbol></defs></svg>
+<div id="zoom" role="dialog" aria-label="Photo"><img alt="Your wall photo"><div><button id="change">Change photo</button> <button id="remove">Remove</button> <button id="shut">Close</button></div></div><input type="file" id="pick" accept="image/*" hidden>
+<div id="sky" aria-hidden="true"></div><div id="light"></div><div id="rooms"></div><nav aria-label="Rooms"></nav><div id="space"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
